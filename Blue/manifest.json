@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "version": "1.0",
+  "name": "MYNT Theme: Blue",
+  "description": "A soft blue theme designed to pair naturally with MYNT's blue color.",
+  "icons": {
+    "48": "images/icon48.png"
+  },
+  "theme": {
+    "colors": {
+      "frame": [213, 230, 254],
+      "frame_inactive": [226, 238, 255],
+      "toolbar": [187, 214, 253],
+      "toolbar_text": [27, 48, 65],
+      "tab_background_text": [27, 48, 65],
+      "tab_text": [22, 38, 52],
+      "ntp_background": [187, 214, 253],
+      "ntp_text": [27, 48, 65],
+      "bookmark_text": [27, 48, 65]
+    }
+  }
+}
